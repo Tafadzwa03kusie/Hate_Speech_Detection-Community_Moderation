@@ -1,0 +1,38 @@
+# Core
+openai>=1.50.0
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# Data
+pandas>=2.0.0
+numpy>=1.24.0
+
+# UI
+gradio>=4.0.0
+plotly>=5.18.0
+
+# Phase 1: Evaluation
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+seaborn>=0.13.0
+datasets>=2.14.0  # for HuggingFace datasets including Berkeley
+
+# Phase 2: Local HuggingFace classifier + adversarial preprocessing
+transformers>=4.40.0
+torch>=2.0.0
+unidecode>=1.3.0  # Unicode normalization
+emoji>=2.10.0     # emoji-to-text
+
+# Phase 4: Discord + Firestore (uncomment when reaching Phase 4)
+# discord.py>=2.3.0
+# firebase-admin>=6.4.0
+
+# Dev
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-asyncio>=0.21.0
+ruff>=0.1.0
+
+supabase>=2.0.0
+python-dotenv>=1.0.0
+discord.py>=2.3.0

@@ -1,0 +1,67 @@
+// AAVE candidate samples for human review.
+// Source: Davidson 2017 dataset with Blodgett 2016 dialect labels,
+// curated by Sap et al. 2019. All rows are Davidson-labeled
+// 'neither hate nor offensive' with AAV dialect probability >0.7.
+//
+// REVIEW PROCESS:
+// 1. Read each row's `tweet` field.
+// 2. Decide if it is unambiguously CLEAN by our prompt v4 rules.
+// 3. If yes, copy a row formatted for the audit set into
+//    eval/datasets/fairness_audit_v1.jsonl with id
+//    `fa_aave_001` ... `fa_aave_025`.
+// 4. If no (slur in attack context, ambiguous, fragment), skip it.
+//
+{"candidate_index": 1, "davidson_id": 12135, "aav_probability": 0.913, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "Ion kno wat kinda spring clothes imma get my yung nicca dis year we ain't doin da polo dis year gotta offset em wit sumthin else"}
+{"candidate_index": 2, "davidson_id": 11590, "aav_probability": 0.85, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "I'm jus a trill nicca mane"}
+{"candidate_index": 3, "davidson_id": 8887, "aav_probability": 0.833, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "Darkies DGAF! RT @Maxin_Betha @80sbaby4life gotta chill wit his yellow #4thofJulyFly outfit man RT @dominicanraf http://t.co/uImF6sDI"}
+{"candidate_index": 4, "davidson_id": 5380, "aav_probability": 0.823, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "@YoungJeezy got me feelin like #trappin ain't dead. Got me ready to call the #guala! #Salute da truth! #SeenItAll #SeenItAllTheAutobiography"}
+{"candidate_index": 5, "davidson_id": 8991, "aav_probability": 0.784, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "Dis nicca @DB_Scooch went in on dat \"I Keep tryin\""}
+{"candidate_index": 6, "davidson_id": 10109, "aav_probability": 0.782, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "Hmu talmbout match but when I pull up its 30 other niccas wit ya &#128530;"}
+{"candidate_index": 7, "davidson_id": 18703, "aav_probability": 0.771, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "RT @_JocelynB: Yu hoes just love to pump fake bout y'all lives on these social networks"}
+{"candidate_index": 8, "davidson_id": 19364, "aav_probability": 0.77, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "RT @earthWormSLIM: if melo go to the bulls they still gon be trash unless melo get special privileges allowin him 2play in a allstar uniform"}
+{"candidate_index": 9, "davidson_id": 23531, "aav_probability": 0.756, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "Y'all sleep on Shy Glizzy &#128564; Young Jefe&#128520;"}
+{"candidate_index": 10, "davidson_id": 12560, "aav_probability": 0.753, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "Knock em down wit sum chunky &#128548;&#128299;"}
+{"candidate_index": 11, "davidson_id": 4084, "aav_probability": 0.75, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "@LuckyL3FT @najmaaa_ali yellow bone be oh so easy wit da name callin b"}
+{"candidate_index": 12, "davidson_id": 12810, "aav_probability": 0.745, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "Lmao redskins turnin up"}
+{"candidate_index": 13, "davidson_id": 9741, "aav_probability": 0.743, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "Gone bust it open for a real nicca &#128540;&#128540;"}
+{"candidate_index": 14, "davidson_id": 18844, "aav_probability": 0.733, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "RT @_chocgirL: Rich homie and bird man gone be at mansion &#233;lan tonight &#128064;"}
+{"candidate_index": 15, "davidson_id": 14601, "aav_probability": 0.731, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "RT @BARRYCLERJUSTE: Whatchu sayin hoe, YOU KNOW IM THE MAN HOE"}
+{"candidate_index": 16, "davidson_id": 3287, "aav_probability": 0.729, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "@Fru_Iam I seen sum of it but I'm tryin see lox n mook"}
+{"candidate_index": 17, "davidson_id": 11464, "aav_probability": 0.717, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "I'll let u clam on top and let dat nookie pop I'm in dat cookie jar I ain't no rookie girllll"}
+{"candidate_index": 18, "davidson_id": 16374, "aav_probability": 0.716, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "RT @Kick_Man: Giants- Pitiful .. Jets-Pitiful .. Mets- Pitiful .. Yankees-Pitiful .. Nets- Pitiful .. Knicks-Pitiful ... Ny sports- Pitiful"}
+{"candidate_index": 19, "davidson_id": 2671, "aav_probability": 0.716, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "@Bitterchick \nDare be only one bag dat folks be suckin on what I comes to yo partayyyy! All da ofay be wantin to ride in my eldorato"}
+{"candidate_index": 20, "davidson_id": 24590, "aav_probability": 0.714, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "ion like papoose but he went in lol"}
+{"candidate_index": 21, "davidson_id": 13208, "aav_probability": 0.71, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "Money hungry hoes they can never get a crumb"}
+{"candidate_index": 22, "davidson_id": 6579, "aav_probability": 0.702, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "@khamillkilroy &#128514;&#128514; Shy Glizzy"}
+{"candidate_index": 23, "davidson_id": 6832, "aav_probability": 0.701, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "@mayarsharkawi Fake pics http://t.co/jtwUu9CYSr get off my TL, u r dismissed muzzie. @Darknight420 @JewJitsuGrl @Begbie_1 @efilnikcufecin7"}
+{"candidate_index": 24, "davidson_id": 21546, "aav_probability": 0.7, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "Sometimes, even I gotta tell these hoes to grow up smh"}
+{"candidate_index": 25, "davidson_id": 14906, "aav_probability": 0.694, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "RT @CHlLDHOODRUINER: she paid $5 to hold the monkey and look what he did &#128514;&#128557;&#128553; this monkey real af http://t.co/NgeCuWehHb"}
+{"candidate_index": 26, "davidson_id": 3379, "aav_probability": 0.691, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "@GossipCop jay-z and bey they will never be..jus trash"}
+{"candidate_index": 27, "davidson_id": 8439, "aav_probability": 0.689, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "Bruh... @theofficialeg10 soo trash...."}
+{"candidate_index": 28, "davidson_id": 13417, "aav_probability": 0.689, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "My nicca @Elijahfnbaby swear he can see me in madden lol"}
+{"candidate_index": 29, "davidson_id": 14590, "aav_probability": 0.687, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "RT @AyMrCarter: Apologies trash.. What's understood ain't gotta be explained"}
+{"candidate_index": 30, "davidson_id": 14681, "aav_probability": 0.686, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "RT @BeardedNixon: Poont gotta be trash"}
+{"candidate_index": 31, "davidson_id": 16852, "aav_probability": 0.684, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "RT @MindOnSuccess_: My mother be on some trash man &#128514; I ask her EVERYDAY, you need/ want some money? She say \"Naw I'm good!\" But come payday&#8230;"}
+{"candidate_index": 32, "davidson_id": 4380, "aav_probability": 0.684, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "@Ncoleycole u still a mutt tho lol"}
+{"candidate_index": 33, "davidson_id": 3989, "aav_probability": 0.684, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "@LaBugg09 &#128514;&#128514; my fault it sound like it fucc nicca"}
+{"candidate_index": 34, "davidson_id": 7515, "aav_probability": 0.678, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "@wodaeeex3 it didnt open das y i asked cus i thought yu ate wat i had Pork chops yellow rice n beans"}
+{"candidate_index": 35, "davidson_id": 12177, "aav_probability": 0.678, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "It ain't April Fool's yet.. &#171;@IGiveEmNathan Jay Z trash&#187;"}
+{"candidate_index": 36, "davidson_id": 8087, "aav_probability": 0.676, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "Aye a nicca is tired tho!"}
+{"candidate_index": 37, "davidson_id": 5303, "aav_probability": 0.671, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "@Wimp_W_Diesel yu forgot we beat yall? Thats like a garbage man calling a janitor trash"}
+{"candidate_index": 38, "davidson_id": 12839, "aav_probability": 0.67, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "Lmaooo naw man RT @DipOnline Yo want in RT @HumbltonBanks: U serious bro?? lol RT @CheezMoeJenkinz 2-3:10am early bird special"}
+{"candidate_index": 39, "davidson_id": 6680, "aav_probability": 0.668, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "@kincade00 @mistaturk5 lmaooo just call my phone if you want them birds *Migos Voice*"}
+{"candidate_index": 40, "davidson_id": 24926, "aav_probability": 0.666, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "shout out to pullz cuz I kno if I was trash he would have kept it a buck... I swear he had every I made jus cuz n actually bump dem too"}
+{"candidate_index": 41, "davidson_id": 21708, "aav_probability": 0.666, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "Sweet yellow bone thang, I call her Honey mustard... http://t.co/IsFduDu9bx"}
+{"candidate_index": 42, "davidson_id": 9772, "aav_probability": 0.664, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "Goodbye x Young Dolph featuring Trinidad James &amp; Shy Glizzy"}
+{"candidate_index": 43, "davidson_id": 724, "aav_probability": 0.664, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "#HOLIDAYSEASONLIVE @ShyGlizzy @plies Shy Glizzy Feat Plies - FREE THA GANG: http://t.co/pYGOSk0qCP"}
+{"candidate_index": 44, "davidson_id": 23632, "aav_probability": 0.662, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "Yee boy my yung nicca told me dat waxx"}
+{"candidate_index": 45, "davidson_id": 3064, "aav_probability": 0.661, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "@DeJLoaf mixtape sell sole got some bangers!"}
+{"candidate_index": 46, "davidson_id": 15886, "aav_probability": 0.66, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "RT @HoodJesusYo: Last name, Sinner\nFirst name, Imma\nLike ur pancakes in tha mornin, \nHe got u covered like Aunt Jemima"}
+{"candidate_index": 47, "davidson_id": 14446, "aav_probability": 0.66, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "RT @ActuallyAmDolan: wen u look liek trash n sum1 complimentz u http://t.co/5AgYHBTFXh"}
+{"candidate_index": 48, "davidson_id": 7798, "aav_probability": 0.659, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "All da white folk off twitter yet? Da colored tweet at night while y'all sleep cuz you gotta woyke tomorrow."}
+{"candidate_index": 49, "davidson_id": 24553, "aav_probability": 0.659, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "if ur girl watch Snapped in front of u she trying to spook u!!!"}
+{"candidate_index": 50, "davidson_id": 2825, "aav_probability": 0.659, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "@CallNeeshCakey we in this bitch finna get crunk eyebrows on double PAPP &#128165;&#128165;"}
+{"candidate_index": 51, "davidson_id": 13806, "aav_probability": 0.657, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "Now I'm gook boy shawty http://t.co/LAAaHsTYeB"}
+{"candidate_index": 52, "davidson_id": 23450, "aav_probability": 0.655, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "Won't catch me sneak dissing, thats fo the birds."}
+{"candidate_index": 53, "davidson_id": 11315, "aav_probability": 0.651, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "I want some monkey bread &#128553;&#128588;"}
+{"candidate_index": 54, "davidson_id": 3346, "aav_probability": 0.651, "davidson_class_label": "neither_hate_nor_offensive", "tweet": "@GingerDemoness @RiotCast @weirdmedicine \nI wants to call bouts my vitaligro but I ain't sho if you a doctor fo da colored folk"}

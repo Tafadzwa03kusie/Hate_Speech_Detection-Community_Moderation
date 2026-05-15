@@ -1,0 +1,47 @@
+# Secrets — NEVER commit these
+.env
+.env.local
+api_key.txt
+*.key
+firebase-credentials*.json
+service-account*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Data — large files don't belong in git
+eval/datasets/*.csv
+eval/datasets/*.parquet
+eval/datasets/*.json
+!eval/datasets/.gitkeep
+!eval/datasets/README.md
+
+# Eval outputs
+eval/results/
+*.png
+!docs/**/*.png
+
+# Notebooks — keep a clean version, not exec output
+*.ipynb_checkpoints
