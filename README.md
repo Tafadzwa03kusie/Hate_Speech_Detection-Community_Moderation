@@ -1,90 +1,217 @@
 # Hate Speech Detection & Moderation Platform
 
-Johns Hopkins University — Gen AI Capstone — 2026
 
-An audit-ready, continuously-learning content moderation platform with adversarial
-robustness and fairness guarantees, deployed live on Discord as the proof-of-concept connector.
+This project explores how AI-assisted moderation systems can detect hate speech in online communities while still keeping humans involved in moderation decisions.
 
-## Project status
+The platform combines:
+- Discord integration
+- GPT-based moderation
+- Hugging Face classifiers
+- adversarial text preprocessing
+- a live moderation dashboard
+- and a cloud database for moderation logs
 
-This repository tracks five phases of work. Each phase is independently demonstrable.
+The goal was not just to classify toxic text, but to build a moderation workflow that is more practical, explainable, and careful about fairness and false positives.
 
-| Phase | Goal | Status |
-|-------|------|--------|
-| 0 | Repair and harden the foundation | in progress |
-| 1 | Real evaluation methodology | not started |
-| 2 | Adversarial robustness, context, ensemble | not started |
-| 3 | Bias and fairness audit | not started |
-| 4 | Live deployment + active learning | not started |
+---
 
-## Structure
+# Project Overview
 
-```
+The system monitors Discord messages in real time and sends them through a two-stage moderation pipeline.
+
+A lightweight Hugging Face classifier first checks whether a message appears clearly safe. If the message looks suspicious, ambiguous, or context-dependent, it is passed to GPT for deeper analysis.
+
+The system can:
+- detect hate speech
+- classify moderation categories
+- estimate severity levels
+- log moderation decisions
+- support moderator review through a live dashboard
+
+The project also includes adversarial preprocessing to handle manipulated text such as:
+- leetspeak
+- invisible Unicode characters
+- styled Unicode text
+- obfuscated hate speech
+
+---
+
+# Why I Built This
+
+Most moderation systems focus heavily on detection accuracy, but contextual language makes moderation much harder than simple keyword matching.
+
+For example:
+- news reporting,
+- reclaimed identity language,
+- advocacy posts,
+- or minority-community speech
+
+can easily be misclassified by poorly designed systems.
+
+This project focuses on building a moderation system that attempts to reduce those kinds of false positives while still remaining useful for real-time moderation.
+
+---
+
+# System Architecture
+
+The platform separates moderation into smaller components so each part can be tested and improved independently.
+
+## Main Components
+
+1. **Discord Bot**
+   - Reads Discord messages in real time
+   - Sends messages to the moderation pipeline
+
+2. **Preprocessing Layer**
+   - Normalizes manipulated or obfuscated text
+   - Handles Unicode tricks and leetspeak
+
+3. **HF Classifier**
+   - Lightweight local classifier
+   - Filters clearly safe messages quickly
+
+4. **GPT Classifier**
+   - Handles nuanced or ambiguous cases
+   - Performs deeper contextual reasoning
+
+5. **Supabase Database**
+   - Stores moderation decisions
+   - Powers dashboard updates
+
+6. **Gradio Dashboard**
+   - Displays live moderation activity
+   - Allows moderator review and overrides
+
+---
+
+# Project Structure
+
+```text
 hate-speech-platform/
 ├── src/
-│   ├── classifiers/      # Pluggable classifier interface + implementations
-│   ├── preprocessing/    # Adversarial de-obfuscation, context extraction
-│   ├── policy/           # Severity to action mapping
-│   ├── storage/          # Firestore client (Phase 4)
-│   └── prompts.py        # Versioned system prompts
-├── apps/
-│   ├── gradio_app.py     # Web UI (existing, refactored)
-│   └── discord_bot.py    # Live Discord bot (Phase 4)
+│   ├── classifiers/
+│   ├── preprocessing/
+│   ├── policy/
+│   ├── storage/
+│   └── prompts.py
+├── bot/
 ├── eval/
-│   ├── harness.py        # Evaluation framework (Phase 1)
-│   ├── metrics.py        # Per-class F1, calibration, etc
-│   ├── bias_audit.py     # Fairness test suite (Phase 3)
-│   └── datasets/         # Berkeley dataset, custom test sets
-├── tests/                # Unit tests
-├── docs/                 # Architecture, methodology, eval reports
-└── scripts/              # CLI utilities
+├── tests/
+├── docs/
+├── scripts/
+└── app.py
 ```
 
-## Quickstart (Windows)
+---
+
+# Features
+
+- Real-time Discord moderation
+- Two-stage AI classification pipeline
+- GPT + Hugging Face ensemble approach
+- Adversarial text normalization
+- Human-in-the-loop moderation workflow
+- Automated evaluation framework
+- Fairness and edge-case testing
+- Live moderation dashboard
+- Supabase moderation logging
+
+---
+
+# Evaluation
+
+The project includes an evaluation pipeline for testing:
+- accuracy
+- precision
+- recall
+- F1 score
+- subgroup fairness
+- adversarial robustness
+
+The evaluation process also included difficult edge cases such as:
+- reclaimed language
+- minority-community speech
+- religious discussion
+- satire
+- news reporting
+
+---
+
+# Quickstart (Windows)
+
+## 1. Create and activate a virtual environment
 
 ```powershell
-# 1. Create and activate a virtual environment
 python -m venv .venv
 .venv\Scripts\activate
-
-# 2. Install dependencies
-pip install -r requirements.txt
-
-# 3. Set up your environment file
-copy .env.example .env
-# Then edit .env and paste your OpenAI key
-
-# 4. Run the smoke test to verify everything works
-pytest tests/ -v
-
-# 5. Launch the Gradio UI
-python apps/gradio_app.py
 ```
 
-## Architecture
+## 2. Install dependencies
 
-The platform separates four concerns that production moderation systems usually
-conflate:
+```powershell
+pip install -r requirements.txt
+```
 
-1. **Detection** — does this text contain hate speech, what kind, how severe.
-   Multiple classifiers vote; an ensemble layer reconciles them.
-2. **Decision** — given detection output, what action should be taken.
-   Configurable policy engine, not hard-coded.
-3. **Action** — execute the decision (warn user, mute, delete) with an appeal path.
-4. **Learning** — moderator overrides flow back to improve detection over time.
+## 3. Configure environment variables
 
-This separation is what every Trust & Safety team at scale actually does. Building
-it this way — rather than as one monolithic classifier — is the architectural
-contribution of the project.
+```powershell
+copy .env.example .env
+```
 
-## Why this is more than a class project
+Then add your API keys and configuration values to the `.env` file.
 
-- Reproducible eval methodology (1000+ samples, per-class metrics, calibration)
-- Adversarial robustness layer (de-obfuscation, perturbation testing)
-- Built-in fairness audit across AAVE, queer in-group speech, religious discussion
-- Active learning loop where moderator overrides improve the system
-- Clean control-plane architecture that maps to real Trust & Safety practice
+---
 
-## License
+## 4. Run tests
+
+```powershell
+pytest tests/ -v
+```
+
+---
+
+## 5. Launch the moderation dashboard
+
+```powershell
+python app.py
+```
+
+---
+
+## 6. Start the Discord bot
+
+```powershell
+python -m bot.main
+```
+
+---
+
+# Current Limitations
+
+The project still has several limitations:
+
+- English-only moderation
+- Some sarcastic or highly contextual messages remain difficult
+- The system currently runs locally rather than fully cloud deployed
+- GPT API usage can become expensive at scale
+- Fairness challenges still exist for certain forms of in-group speech
+
+These limitations are documented intentionally because moderation systems are still an open research problem.
+
+---
+
+# Future Improvements
+
+Possible future improvements include:
+- multilingual moderation
+- cloud deployment
+- conversation-level context memory
+- image moderation
+- larger fairness evaluation datasets
+- better handling of sarcasm and coded language
+
+---
+
+# License
 
 MIT
